@@ -1,0 +1,1 @@
+Castlevania is a action-platformer game that was developed by Konami in 1986. It originally was released for the Famicon Disk System and in 1987 it released for the Nintendo Entertainment System (NES)
