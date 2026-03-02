@@ -40,7 +40,7 @@ North American Release: May 1, 1987 (on the NES)
 
 ### History of versions
 
-The Classic Era (1986–1994)
+#### The Classic Era (1986–1994)
 Focus: Linear platforming, high difficulty, and stage-based progression.
 
 Castlevania II: Simon’s Quest (1987): A bold, experimental departure that added RPG elements, a day/night cycle, and a non-linear world.
@@ -52,7 +52,7 @@ Super Castlevania IV (1991): A 16-bit "re-imagining" of the first game, famous f
 Castlevania: Rondo of Blood (1993): Often cited as the peak of the classic style, released on the PC Engine Super CD-ROM.
 
 
-The Metroidvania Era (1997–2008)
+#### The Metroidvania Era (1997–2008)
 Focus: Exploration, backtracking, leveling up, and gear collection.
 
 Symphony of the Night (1997): The turning point. It swapped linear levels for a massive, interconnected castle.
@@ -66,7 +66,7 @@ The N64/PS2 Era: Early 3D attempts like Castlevania 64 and Lament of Innocence m
 Lords of Shadow (2010): A full reboot developed by MercurySteam. It was a cinematic action-heavy take that reset the lore entirely, though it remains a separate continuity from the main "Belmont" timeline.
 
 
-4. Recent Legacy
+#### Recent Legacy
 While there hasn't been a major new mainline entry since 2014, the series lives on through:
 
 The Netflix Animated Series: A massive hit that brought the lore of Castlevania III and Symphony of the Night to a mainstream audience.
