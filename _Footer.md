@@ -1,3 +1,2 @@
-# General Analysis
-## Genre
+
 
