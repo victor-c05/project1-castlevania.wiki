@@ -1,5 +1,9 @@
-# Art Style
-yesyesyes
+# Mood Analysis
+
+Castlevania is a pixel art game with a medieval gothic style. You play in the castle where a vampire lives and that is reflected in the dark and moody scenaries and horror themed enemies, like mummies, bats and flying medusa heads. Your weapons are also things you could get in a medieval settins: axes, daggers and whips, or holy tools suitable for a vampire hunter: holy water and a clock that stops time. 
+
+Like all games from the NES, Castlevania has a pretty limited color palette for sprites and the background.
+
 # _Concept Art_
 ## Artwork
 ![cv_castlevania_cover](https://github.com/user-attachments/assets/55194016-1350-4ec6-9536-667d0d6c685f)
@@ -29,3 +33,13 @@ yesyesyes
 ![vk_knight](https://github.com/user-attachments/assets/225a949d-755c-4e45-b352-905ca12644bf)
 ![vk_mummy](https://github.com/user-attachments/assets/83cbb7f7-1e36-47af-905b-3a4d5c75f9c5)
 ![vk_medusa](https://github.com/user-attachments/assets/6330652c-2379-42f6-a561-0e35c0774c70)
+
+# Sprites
+
+yesyes
+
+# Level Art
+
+yesyes
+
+#
