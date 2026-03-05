@@ -20,4 +20,10 @@ When you die and all your lifes are already gone you will be presented with the 
 
 <img width="256" height="240" alt="castlevania_gameover" src="https://github.com/user-attachments/assets/133b3af6-f296-412b-86f3-c4c67d56e39f" />
 
+# End Screen
+
+When beating the game you are presented with a cutscene of Dracula's castle collapsing and some gag credits start appearing on the screen. The credits reference famous actors from horror films and the author of the book Dracula, with their names slightly changed, instead of the real developers and artists who made the game. This was common at the time as companies were scared of competition poaching them, so they didn't let them writing their names in the game.
+At the end of the cutscene you are shown "THANK YOU FOR PLAYING." and start again, from 1-1, but now with harder enemies.
+
+<add image here>
 
