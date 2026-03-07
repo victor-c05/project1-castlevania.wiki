@@ -13,6 +13,8 @@ The HUD inside the game is visible in the top part of the screen. It shows the c
 
 <img width="512" height="128" alt="castlevania_ighud" src="https://github.com/user-attachments/assets/eb49555b-c416-42b1-8bd9-fe7517c207f5" />  
 <img width="512" height="480" alt="castlevania_hud_xplnd" src="https://github.com/user-attachments/assets/2c432884-7747-4003-9a75-8c06ab582feb" />
+<this is from castlevnia 3 nooo>
+
 
 # Game Over Screen
 
