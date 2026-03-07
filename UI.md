@@ -29,8 +29,16 @@ When you die and all your lifes are already gone you will be presented with the 
 
 # End Screen
 
-When beating the game you are presented with a cutscene of Dracula's castle collapsing and some gag credits start appearing on the screen. The credits reference famous actors from horror films and the author of the book Dracula, with their names slightly changed, instead of the real developers and artists who made the game. This was common at the time as companies were scared of competition poaching them, so they didn't let them writing their names in the game.
-At the end of the cutscene you are shown "THANK YOU FOR PLAYING." and start again, from 1-1, but now with harder enemies.
+When beating the game you are presented with a cutscene of Dracula's castle collapsing and some gag credits start appearing on the screen. The credits reference famous actors from horror films and the author of the book Dracula, with their names slightly changed, instead of the real developers and artists who made the game. This was common at the time as companies were scared of competition poaching them, so they didn't let them writing their names in the game. After showing that there's a text congratulating the player, with "YOU PLAYED THE GREATEST ROLE IN THIS STORY" and "THANK YOU FOR PLAYING".
+After the credits you don't go to the main menu. Instead you immediately start a new game from the first level, now with harder enemies.
 
-> <add image here>
+<img width="256" height="224" alt="game (1)" src="https://github.com/user-attachments/assets/cac04da2-fa04-4428-bb65-f6a7acfabc9c" />
+<img width="256" height="224" alt="credits_parstaff" src="https://github.com/user-attachments/assets/142ee632-e677-40b6-bc0f-299422d19e65" />
+<img width="256" height="224" alt="game (2)" src="https://github.com/user-attachments/assets/246e52cf-29da-4bef-b125-ca0b59821c38" />
+<img width="256" height="224" alt="game (3)" src="https://github.com/user-attachments/assets/61785aab-fd58-4a12-8bdd-3929537bbf60" />
+<img width="256" height="224" alt="credits_thankyou" src="https://github.com/user-attachments/assets/126edd24-529e-4805-9cbc-5eed8c092e7e" />
+
+
+
+
 
