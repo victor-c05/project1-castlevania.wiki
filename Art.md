@@ -2,7 +2,7 @@
 
 Castlevania is a pixel art game with a medieval gothic style. You play in the castle where a vampire lives and that is reflected in the dark and moody scenaries and horror themed enemies, like mummies, bats and flying medusa heads. Your weapons are also things you could get in a medieval settins: axes, daggers and whips, or holy tools suitable for a vampire hunter: holy water and a clock that stops time. 
 
-Like all games from the NES, Castlevania has a pretty limited color palette for sprites and the background.
+Like all games from the NES, Castlevania has a pretty limited color palette for sprites and the background. We couldn't find much concept art of Castlevania I, with only the cover of the game and a few drawings of the main character, plus what was included in the game manual.
 
 # _Concept Art_
 ## Artwork
