@@ -15,7 +15,7 @@ The HUD inside the game is visible in the top part of the screen. It shows the c
 
 > <img width="256" height="224" alt="hudbig_cas1" src="https://github.com/user-attachments/assets/c0d38c2e-372d-4adf-bdd6-c9886145789a" />
 
-<img width="497" height="374" alt="Captura de pantalla 2026-03-09 144418" src="https://github.com/user-attachments/assets/5c44bb4d-28ef-4805-9452-ff2bf36288bb" />
+> <img width="497" height="374" alt="Captura de pantalla 2026-03-09 144418" src="https://github.com/user-attachments/assets/5c44bb4d-28ef-4805-9452-ff2bf36288bb" />
 
 ***
 
