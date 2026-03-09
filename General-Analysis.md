@@ -12,9 +12,14 @@ In various attempts to bring the series into 3D, the gameplay shifted toward fas
 
 ## Similar games
 
-Symphony of the Night, Aria of Sorrow, Order of Ecclesia, Lament of Innocence, Lords of Shadow reboot series, Dracula's Curse and more future versions from Castlevania.
+*  Symphony of the Night, Aria of Sorrow, Order of Ecclesia, Lament of Innocence, Lords of Shadow reboot series, Dracula's Curse and more future versions from Castlevania.
 
-//Ghosts n Goblins
+*  Ghosts 'n Goblins
+
+* Bloodstained: Curse of the Moon - Developed by an indie studio with the intent to mimic the feeling of the classic Castlevania, with an 8-bit aesthetic and modes to either play with more modern controls or like the originals.
+
+*  Bloodstained: Ritual of the Night - Developed by an indie studio with some of the people who worked in the Castlevania Games (Koji Igarashi), a more modern spiritual successor to games like Symphony of the Night with modern graphics.
+
 
 ## History of the game
 
