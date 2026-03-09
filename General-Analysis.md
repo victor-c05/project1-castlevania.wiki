@@ -43,7 +43,7 @@ North American Release: May 1, 1987 (on the NES)
 #### The Classic Era (1986–1994)
 Focus: Linear platforming, high difficulty, and stage-based progression.
 
-Castlevania II: Simon’s Quest (1987): A bold, experimental departure that added RPG elements, a day/night cycle, and a non-linear world.
+Castlevania II: Simon’s Quest (1987): A bold, experimental departure that added RPG elements, a day/night cycle, and a non-linear world. 
 
 Castlevania III: Dracula’s Curse (1989): Returned to the linear style but added multiple playable characters and branching paths.
 
@@ -69,9 +69,13 @@ Lords of Shadow (2010): A full reboot developed by MercurySteam. It was a cinema
 #### Recent Legacy
 While there hasn't been a major new mainline entry since 2014, the series lives on through:
 
+Konami has announced a new game, set to release in 2026, Castlevania: Belmont's Curse. 
+
 The Netflix Animated Series: A massive hit that brought the lore of Castlevania III and Symphony of the Night to a mainstream audience.
 
 Collections: Konami has released several "Anniversary" and "Advance" collections, keeping the classic titles playable on modern hardware.
+
+New metroidvanias are released by indie developers and other companies: Bloodstained: Ritual of the Night (2019), Hollow Knight (2017), Hollow Knight: Silksong (2025), Blasphemous (2019), Metroid Dread (2021).
 
 
 
