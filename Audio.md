@@ -1,4 +1,26 @@
-## Soundtracks
+# Soundtrack
+
+|**Section**|**Music**|**Description**|
+|:------:|:-----:|:-----:|
+||||
+|Name Entry Screen (JP only)|[Underground](https://github.com/victor-c05/project1-castlevania/blob/d7b905441146ff3326ccbd71ad53c44c2c58aa58/wiki%20files/music%20%26%20sfx/soundtrack/01%20Underground.flac)|Featured in the Name Entry Screen at the start of Castlevania for the Famicon. Outside of Japan this screen didn't get included, alongside the track.|
+|Intro Theme|Prologue|Plays immediately after pressing start, during the Intro Cutscene before Gameplay.|
+|Level 1|Vampire Killer||
+|Boss Theme|Poison Mind||
+|End of each level|Stage Clear||
+|Level 2  &  Level 4 Overground|Stalker||
+|Level 3|Wicked Child||
+|Level 4 Underground||
+|Level 5|Heart of Fire||
+|Life Lost|Player Miss||
+|Game Over Screen|Game Over||
+|Level 6 Clock Tower|Out of Time||
+|Level 6 Dracula Fight|Nothing to Lose||
+|Level 6 Dracula Second Form|Black Night||
+|After Defeating Dracula|All Clear|A short triumphant fanfare that plays after finishing the game. It signals victory and closure.|
+|End Credits|Voyager||
+|links|https://castlevania.fandom.com/wiki/Category:Castlevania_Music_Tracks||
+|links2|https://downloads.khinsider.com/game-soundtracks/album/castlevania||
 
 ### 1. All Clear
 A short triumphant fanfare that plays after finishing the game. It signals victory and closure.
@@ -108,13 +130,3 @@ https://www.zophar.net/music/nintendo-nes-nsf/castlevania
 |Unpause|Resuming the game|
 
 ## File links
-
-#test
-
-|**Level**|**Music**|
-|:------:|:-----:|
-|||
-|Name Entry Screen (Only JP)|[Underground](https://github.com/victor-c05/project1-castlevania/blob/d7b905441146ff3326ccbd71ad53c44c2c58aa58/wiki%20files/music%20%26%20sfx/soundtrack/01%20Underground.flac)|
-|links|https://castlevania.fandom.com/wiki/Category:Castlevania_Music_Tracks|
-|links2|https://downloads.khinsider.com/game-soundtracks/album/castlevania|
-|tes3|dak|
