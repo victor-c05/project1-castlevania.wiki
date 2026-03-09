@@ -78,37 +78,37 @@ We were able to find the manual that came originally with the game, that also co
 
 ### Stage 1 - Entrance
 
-<img width="359" height="388" alt="castlevania_tilesets_level1" src="https://github.com/user-attachments/assets/9e3393ec-bb20-4f0f-8ebf-fdac86ad5321" />
+<img width="180" height="194" alt="castlevania_tilesets_level1" src="https://github.com/user-attachments/assets/9e3393ec-bb20-4f0f-8ebf-fdac86ad5321" />
 <br/>
-<img width="2308" height="211" alt="NES - Castlevania - Stages - Level 1_ Entrance_1" src="https://github.com/user-attachments/assets/ce7c02e2-bb1c-461d-b6f1-31271c05feb5" />
-<img width="1286" height="411" alt="NES - Castlevania - Stages - Level 1_ Entrance_2" src="https://github.com/user-attachments/assets/55fad9ab-7c15-49cd-ba23-7c48b72a039b" />
+<img width="1154" height="202" alt="NES - Castlevania - Stages - Level 1_ Entrance_1" src="https://github.com/user-attachments/assets/ce7c02e2-bb1c-461d-b6f1-31271c05feb5" />
+<img width="1143" height="202" alt="NES - Castlevania - Stages - Level 1_ Entrance_2" src="https://github.com/user-attachments/assets/55fad9ab-7c15-49cd-ba23-7c48b72a039b" />
 
 ### Stage 2 - Main Hall
 
-<img width="293" height="369" alt="castlevania_tilesets_level2" src="https://github.com/user-attachments/assets/932b2caf-3619-4abf-89cd-608fb873996a" />
+<img width="147" height="185" alt="castlevania_tilesets_level2" src="https://github.com/user-attachments/assets/932b2caf-3619-4abf-89cd-608fb873996a" />
 <br/>
-<img width="769" height="501" alt="NES - Castlevania - Stages - Level 2_ Main Hall_1" src="https://github.com/user-attachments/assets/936fa05a-9993-4732-8e1b-0b5100d6300f" />
-<img width="1287" height="626" alt="NES - Castlevania - Stages - Level 2_ Main Hall_2" src="https://github.com/user-attachments/assets/9df1839f-b454-4a59-9ed0-5bf9f8f0d0c1" />
+<img width="385" height="251" alt="NES - Castlevania - Stages - Level 2_ Main Hall_1" src="https://github.com/user-attachments/assets/936fa05a-9993-4732-8e1b-0b5100d6300f" />
+<img width="643" height="313" alt="NES - Castlevania - Stages - Level 2_ Main Hall_2" src="https://github.com/user-attachments/assets/9df1839f-b454-4a59-9ed0-5bf9f8f0d0c1" />
 
 ### Stage 3 - Crumbling Tower
 
-<img width="286" height="367" alt="castlevania_tilesets_level3" src="https://github.com/user-attachments/assets/c1953d4e-8db7-4c07-8d1e-7918005083f9" />
+<img width="143" height="184" alt="castlevania_tilesets_level3" src="https://github.com/user-attachments/assets/c1953d4e-8db7-4c07-8d1e-7918005083f9" />
 <br/>
 <img width="1544" height="414" alt="NES - Castlevania - Stages - Level 3_ Crumbling Tower_1" src="https://github.com/user-attachments/assets/96fc8799-732b-4960-b95b-6395c2047ad5" />
 <img width="2050" height="214" alt="NES - Castlevania - Stages - Level 3_ Crumbling Tower_2" src="https://github.com/user-attachments/assets/ed9b6b23-fe93-4e6f-a68c-93b23c6712c2" />
 
 ### Stage 4 - Underground Caverns
 
-<img width="276" height="371" alt="castlevania_tilesets_level4" src="https://github.com/user-attachments/assets/e4aacc6c-f086-44b7-a45d-06f21d42abc0" />
+<img width="138" height="186" alt="castlevania_tilesets_level4" src="https://github.com/user-attachments/assets/e4aacc6c-f086-44b7-a45d-06f21d42abc0" />
 <br/>
-<img width="2574" height="207" alt="NES - Castlevania - Stages - Level 4_ Underground Caverns_2" src="https://github.com/user-attachments/assets/3d1cc963-64f7-4645-80f2-bdb395e5e2ba" />
-<img width="1780" height="208" alt="NES - Castlevania - Stages - Level 4_ Underground Caverns_1" src="https://github.com/user-attachments/assets/fd8bd286-c7fc-46cc-947b-3e59f14e042d" />
+<img width="1287" height="104" alt="NES - Castlevania - Stages - Level 4_ Underground Caverns_2" src="https://github.com/user-attachments/assets/3d1cc963-64f7-4645-80f2-bdb395e5e2ba" />
+<img width="890" height="104" alt="NES - Castlevania - Stages - Level 4_ Underground Caverns_1" src="https://github.com/user-attachments/assets/fd8bd286-c7fc-46cc-947b-3e59f14e042d" />
 
 ### Stage 5 - Cursed Prison
 
-<img width="285" height="375" alt="castlevania_tilesets_level5" src="https://github.com/user-attachments/assets/3264769a-a672-414c-870e-55c6ef9f26e5" />
+<img width="143" height="188" alt="castlevania_tilesets_level5" src="https://github.com/user-attachments/assets/3264769a-a672-414c-870e-55c6ef9f26e5" />
 <br/>
-<img width="2311" height="825" alt="NES - Castlevania - Stages - Level 5_ Cursed Prison" src="https://github.com/user-attachments/assets/86e391f1-5eec-456e-b334-5f406f3919fd" />
+<img width="1155" height="412" alt="NES - Castlevania - Stages - Level 5_ Cursed Prison" src="https://github.com/user-attachments/assets/86e391f1-5eec-456e-b334-5f406f3919fd" />
 
 ### Stage 6 - Clock Tower
 
