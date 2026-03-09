@@ -17,7 +17,8 @@ The Symphony of the Night The cycle reached a critical juncture during the era o
 
 <from the manual>
 
-Step into the shadows of the deadliest dwelling on earth. You've arrived at Castlevania, and you're here on business: to destroy forever the Curse of the Evil Count. 
+Step into the shadows of the deadliest dwelling on earth. You've arrived at Castlevania, and you're here on business: to destroy forever the Curse of the Evil Count. <br>
+
 <img width="496" height="202" alt="image" src="https://github.com/user-attachments/assets/d71b0541-a251-440f-938a-b4de404669a3" /> <br>
 
 <from the wiki>
