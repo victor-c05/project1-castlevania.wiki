@@ -1,5 +1,3 @@
-# UI
-
 ## Start and Main Menu
 
 When entering the game the player is presented directly with the start screen: in the center and biggest the title of the game, the imagotype of Konami on top, an instruction to how to start the game below the title and some light credits at the bottom of the screen. Pressing start initiates the game, letting you play after a short cutscene.
