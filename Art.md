@@ -19,7 +19,7 @@ We were able to find the manual that came originally with the game, that also co
 <img width="786" height="594" alt="enemies_2_manual" src="https://github.com/user-attachments/assets/2a7f78e0-fe93-4b0c-9d50-6d31ee713bdc" />
 <img width="786" height="594" alt="enemies_3_manual" src="https://github.com/user-attachments/assets/c988a8f3-c0b2-42d3-a799-1744631d9c32" />
 
-### Items
+### Weapons
 
 <img width="786" height="594" alt="weapons_1_manual" src="https://github.com/user-attachments/assets/435bc598-e8ea-4d87-96f8-bb4f59600502" />
 <img width="786" height="594" alt="weapons_2_manual" src="https://github.com/user-attachments/assets/54ebfa9f-0806-4b66-b8de-401120845131" />
