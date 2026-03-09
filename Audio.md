@@ -45,6 +45,6 @@ https://www.zophar.net/music/nintendo-nes-nsf/castlevania
 |:------:|:-----:|
 |||
 |Name Entry Screen (Only JP)|[Underground](https://github.com/victor-c05/project1-castlevania/blob/d7b905441146ff3326ccbd71ad53c44c2c58aa58/wiki%20files/music%20%26%20sfx/soundtrack/01%20Underground.flac)|
-|te||
-|test3||
+|links|https://castlevania.fandom.com/wiki/Category:Castlevania_Music_Tracks|
+|links2|https://downloads.khinsider.com/game-soundtracks/album/castlevania|
 |tes3|dak|
