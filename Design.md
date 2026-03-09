@@ -45,5 +45,13 @@ objects, etc.
 
 # Controls 
 
-Describe the user controls and how these relate to user actions
-(keyboard/mouse/gamepad)
+<Describe the user controls and how these relate to user actions
+(keyboard/mouse/gamepad)>
+
+Castlevania was released for the NES and as such its controls are thought out with that controller in mind, although you can easily play with modern controllers without any issue. A guide of the controls came included with the original game.
+
+You moved your character with the Control Pad (or D-Pad), letting you move left or right, crouching, going up stairs and using sub-weapons. You attacked with the B Button, using it plainly would attack with the whip and pressing it while holding up in D-Pad would use your currently held sub-weapon. You jumped with the A Button, being able to jump wile moving to the left or right to jump in those directions. The Start Button was used to begin and pause the game. The Select Button was unused.
+
+In Castlevania I you could not move your character while attacking with your whip or using sub-weapons, and jumping would lock your direction until you reached the floor again. This made the movement somewhat sluggish and very deliberate
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/67b7dc96-831d-4375-b78e-99081ecfa50c" />
+
