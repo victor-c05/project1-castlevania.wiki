@@ -2,9 +2,37 @@
 
 Castlevania is a pixel art game with a medieval gothic style. You play in the castle where a vampire lives and that is reflected in the dark and moody scenaries and horror themed enemies, like mummies, bats and flying medusa heads. Your weapons are also things you could get in a medieval settins: axes, daggers and whips, or holy tools suitable for a vampire hunter: holy water and a clock that stops time. 
 
-Like all games from the NES, Castlevania has a pretty limited color palette for sprites and the background. We couldn't find much concept art of Castlevania I, with only the cover of the game and a few drawings of the main character, plus what was included in the game manual.
+Like all games from the NES, Castlevania has a pretty limited color palette for sprites and the background, which changed every level to make full use of the resources available.
 
-# _Concept Art_
+# Box Art
+
+### _USA Version_
+<img width="512" height="362" alt="castlevania_boxart_512" src="https://github.com/user-attachments/assets/4837515d-2b28-4e95-806a-7e263bea6b13" />
+
+
+### _JP Version_
+<img width="512" height="509" alt="Captura de pantalla 2026-03-09 121719" src="https://github.com/user-attachments/assets/88df6dbf-4a9a-487e-bb77-f9973967df3f" />
+<img width="512" height="358" alt="Captura de pantalla 2026-03-09 121723" src="https://github.com/user-attachments/assets/c349dc81-5a37-40ae-a0d5-e1b25399f6e4" />
+
+# Concept Art
+We were able to find some of the original concept art of Castlevania in a book from Castlevania the Anniversary Collection.
+
+## Player Character
+
+In the first page we can see how they planned the different animations the player character would be affected by, like being hit or attacking with the whip, already prepared inside a grid to later pass into pixel art form suitable for the console.
+In the second page there are details of the player character, originally named "Peter Dante" until they changed his name to Simon Belmont in the final release. They planned to let you whip in diagonals too, but in the final product you can only whip horizontally. The how to use whip / power up also works different as it does in-game. 
+
+<img width="567" height="820" alt="concept_art_char_1_a" src="https://github.com/user-attachments/assets/3b4eaa58-fa1a-4939-911e-48eea288ab69" />
+<img width="609" height="843" alt="concept_art_char_2_a" src="https://github.com/user-attachments/assets/e9b8fee9-9046-4880-890b-b03307d7a6ca" />
+
+## HUD, Map, Items and Weapons
+
+The concept art also features early drawings of the HUD and stage layout, mostly unchanged. A drawing of the layout of the map, with arrows indicating the general connections between levels is also shown, very similar to the one shown between levels in-game and featured in the game manual included in the box of the original game. 
+In the right page we can see a list of the power ups planned for the game. That made it into the final product, the dagger, axe, the holy water / fire bomb, the money bags, the hearts and the double and triple shot are missing from the concept art. However, in contrast, in the game we can't find Pow food, Bonus points (replaced with money), the Garlic, the Pistol with silver bullets, the Stake, Transformation, the Guardian Spirit Bird, the Bible and the Excalibur. 
+<img width="1182" height="820" alt="castlevania_concept_art_items_adj" src="https://github.com/user-attachments/assets/82bcb9bd-6aea-4a88-9a38-ea8de16831c1" />
+
+
+
 ## Artwork
 > ![cv_castlevania_cover](https://github.com/user-attachments/assets/55194016-1350-4ec6-9536-667d0d6c685f)
 ![cv_belmont](https://github.com/user-attachments/assets/d97930a7-5638-4886-9586-056891241eb7)
