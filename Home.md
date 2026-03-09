@@ -4,6 +4,7 @@ Castlevania is a action-platformer game that was developed by Konami in 1986. It
 ![cv_castlevania_cover](https://github.com/user-attachments/assets/3d47fba7-6e7d-4fc2-be56-0f189f9d1825)
 
 ## People involved
+![vk_vampire](https://github.com/victor-c05/project1-castlevania/blob/b8f533a85b81ba72b2166479430ab1e8db577dc4/wiki%20files/art/vampire_killer/vk_vampire.jpg)
 
 
 ## Index
