@@ -80,7 +80,7 @@ The Netflix Animated Series: A massive hit that brought the lore of Castlevania 
 
 Collections: Konami has released several "Anniversary" and "Advance" collections, keeping the classic titles playable on modern hardware.
 
-New metroidvanias are released by indie developers and other companies: Bloodstained: Ritual of the Night (2019), Hollow Knight (2017), Hollow Knight: Silksong (2025), Blasphemous (2019), Metroid Dread (2021).
+New metroidvanias are released by indie developers and other companies: Bloodstained games, Hollow Knight (2017), Hollow Knight: Silksong (2025), Blasphemous (2019), Metroid Dread (2021).
 
 
 
