@@ -36,6 +36,76 @@ One of the most beloved tracks. Energetic, adventurous, and stylish—perfectly 
 <<https://downloads.khinsider.com/game-soundtracks/album/castlevania
 ## FX
 https://www.zophar.net/music/nintendo-nes-nsf/castlevania
+### Player‑Related Effects
+#### Whip Effects
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Whip swing|Pressing the attack button (any whip level)|
+|Whip hit (enemy)|Whip connects with an enemy’s hitbox|
+|Whip hit (breakable object)|Whip hits candles, walls, or destructible blocks|
+#### Movement & Damage
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Jump|Pressing jump|
+|Landing thud|Simon lands on the ground after a jump/fall|
+|Player hurt|Simon takes damage from enemy, projectile, or hazard|
+|Death sound|Simon’s HP reaches zero|
+|Respawn sound|Simon reappears after death|
+
+### Sub-Weapon Effects
+#### Thrown Weapons
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Dagger throw|Using the dagger sub‑weapon|
+|Axe throw|Using the axe sub‑weapon|
+|Holy water throw|Using holy water|
+|Holy water flame|Holy water hits ground and creates a flame pillar|
+|Boomerang (cross) throw|Using the cross sub‑weapon|
+|Boomerang return|Cross returns to Simon|
+
+#### Special Weapon Effects
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Stopwatch activation|Using the stopwatch (freezes enemies)|
+|Stopwatch tick|Time‑freeze active|
+
+### Enemy & Boss Effects
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Enemy hit|Enemy takes damage from whip or sub‑weapon|
+|Enemy death|Enemy HP reaches zero|
+|Enemy projectile|Skeleton bones, bat swoops, Medusa heads, etc|
+#### Boss-Specific
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Boss roar/intro|Boss appears (e.g., Bat, Medusa, Mummy, Frankenstein, Death, Dracula)|
+|Boss hit|Boss takes damage|
+|Boss death|Boss defeated; triggers orb drop|
+
+### Item & Pickup Effects
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Candle break|Candle destroyed, item spawns|
+|Item pickup|Collecting hearts, sub‑weapons, money bags, pork chop, etc|
+|Heart pickup|Picking up small or large hearts|
+|Power‑up whip upgrade|Collecting the whip upgrade orb|
+|Cross screen‑clear|Picking up the cross that destroys all enemies on screen|
+|Invisibility potion|Picking up the temporary invincibility item|
+
+### Stage & Environmental Effects
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Door opening|Entering a new area (side‑scroll transition)|
+|Stair step|Simon steps onto stairs|
+|Breakable wall crumble|Hidden wall breaks (usually revealing pork chop)|
+|Stage clear jingle|Picking up the orb after defeating a boss|
+
+### Menu & UI Effects
+|**Effect**|**Event that triggers it**|
+|:---|:---|
+|Start game|Pressing Start on title screen|
+|Pause|Pausing the game|
+|Unpause|Resuming the game|
 
 ## File links
 
