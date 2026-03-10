@@ -36,9 +36,9 @@ Introductory level of the game. Leaves you room to experiment with the controls,
 
 ### Boss
 
-|Boss|Description|Sprite|
-|:---:|:---|:---|
-| <h3> Phantom Bat </h3> |||
+|Boss|Description|Stats|Sprite|
+|:---:|:---|:---:|:---:|
+| <h3> Phantom Bat </h3> ||stats||
 
 ### Power-ups & Items
 
@@ -55,9 +55,9 @@ A more vertical level where you have to climb a tower climbing stairs, jumping o
 
 ### Boss
 
-|Boss|Description|Sprite|
-|:---:|:---|:---|
-| <h3> Queen Medusa </h3> |||
+|Boss|Description|Stats|Sprite|
+|:---:|:---|:---:|:---:|
+| <h3> Queen Medusa </h3> ||||
 
 ### Power-ups & Items
 
@@ -74,9 +74,9 @@ A section with harder patterns of enemies compared of what came before. The new 
 
 ### Boss
 
-|Boss|Description|Sprite|
-|:---:|:---|:---|
-| <h3> Mummies </h3> |||
+|Boss|Description|Stats|Sprite|
+|:---:|:---|:---:|:---:|
+| <h3> Mummies </h3> ||||
 
 ### Power-ups & Items
 
@@ -93,9 +93,9 @@ There is a considerable difficulty spike in this level. After falling down the a
 
 ### Boss 
 
-|Boss|Description|Sprite|
-|:---:|:---|:---|
-| <h3> Frankenstein & Igor </h3> |||
+|Boss|Description|Stats|Sprite|
+|:---:|:---|:---:|:---:|
+| <h3> Frankenstein & Igor </h3> ||||
 
 ### Power-ups & Items
 
@@ -112,9 +112,9 @@ The enemy in this area are difficult to take care of unless you are properly pre
 
 ### Boss
 
-|Boss|Description|Sprite|
-|:---:|:---|:---|
-| <h3> Death </h3> |||
+|Boss|Description|Stats|Sprite|
+|:---:|:---|:---:|:---:|
+| <h3> Death </h3> ||||
 
 ### Power-ups & Items
 
@@ -131,10 +131,10 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 
 ### Boss
 
-||Boss|Description|Sprite|
-|:---:|:---:|:---|:---|
-|Phase 1| <h3> Dracula </h3> |||
-|Phase 2| <h3> Spirit of Dracula </h3>
+||Boss|Description|Stats|Sprite|
+|:---:|:---:|:----|:---:|:---:|
+|Phase 1| <h3> Dracula </h3> ||||
+|Phase 2| <h3> Spirit of Dracula </h3>||||
 
 ### Power-ups & Items
 
