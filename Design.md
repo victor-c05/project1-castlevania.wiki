@@ -12,11 +12,15 @@ You play as Simon Belmont, the descendant of Christopher Belmont, which has the 
 
 After his battle with Count Dracula, even though he was succesful in vanquishing him, he was cursed, which is the setting stage for the second game of the saga: Castlevania II: Simon's Quest.
 
-# Analysis of each level
+Analysis of each level
+
 
 difficulty, items/power-ups/enemies/bosses. Collision layout.
 
-## Level 1
+<details>
+<summary>
+Level 1 
+</summary>
 
 ### Difficulty
 
@@ -26,6 +30,7 @@ difficulty, items/power-ups/enemies/bosses. Collision layout.
 
 ### Power-ups & Items
 
+</details>
 
 
 ## Level 2
@@ -87,6 +92,8 @@ difficulty, items/power-ups/enemies/bosses. Collision layout.
 ### Boss
 
 ### Power-ups & Items
+
+</details>
 
 # Gameplay
 
