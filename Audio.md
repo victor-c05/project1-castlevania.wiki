@@ -3,8 +3,8 @@
 |**Section**|**Music**|**Description**|
 |:------:|:-----:|:-----:|
 ||||
-|Name Entry Screen (JP only)|[Underground](https://github.com/victor-c05/project1-castlevania/blob/d7b905441146ff3326ccbd71ad53c44c2c58aa58/wiki%20files/music%20%26%20sfx/soundtrack/01%20Underground.flac)|Featured in the Name Entry Screen at the start of Castlevania for the Famicon. Outside of Japan this screen didn't get included, alongside the track.|
-|Intro Theme|Prologue|Plays immediately after pressing start, during the Intro Cutscene before Gameplay.|
+|Name Entry Screen (JP only)|[Underground](https://github.com/victor-c05/project1-castlevania/blob/f7d72eb99d3591a6ca20c98cece7398a1fe0d608/wiki%20files/music%20%26%20sfx/soundtrack/FLAC/01%20Underground.flac)|Featured in the Name Entry Screen at the start of Castlevania for the Famicon. Outside of Japan this screen didn't get included, alongside the track.|
+|Intro Theme|Prologue<br> [[FLAC]](https://www.youtube.com/watch?v=dQw4w9WgXcQ) [[OGG]](https://www.youtube.com/watch?v=dQw4w9WgXcQ)|Plays immediately after pressing start, during the Intro Cutscene before Gameplay.|
 |Level 1|Vampire Killer||
 |Boss Theme|Poison Mind||
 |End of each level|Stage Clear||
