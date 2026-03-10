@@ -5,59 +5,23 @@
 |               |                                                           ||
 |Name Entry Screen (JP only)|[Underground](https://github.com/victor-c05/project1-castlevania/blob/f7d72eb99d3591a6ca20c98cece7398a1fe0d608/wiki%20files/music%20%26%20sfx/soundtrack/FLAC/01%20Underground.flac)|Featured in the Name Entry Screen at the start of Castlevania for the Famicon. Outside of Japan this screen didn't get included, alongside the track.|
 |Intro Theme|Prologue<br> [[FLAC]](https://www.youtube.com/watch?v=dQw4w9WgXcQ) [[OGG]](https://www.youtube.com/watch?v=dQw4w9WgXcQ)|Plays immediately after pressing start, during the Intro Cutscene before Gameplay.|
-|Level 1|Vampire Killer||
-|Boss Theme|Poison Mind||
-|End of each level|Stage Clear||
-|Level 2  &  Level 4 Overground|Stalker||
-|Level 3|Wicked Child||
-|Level 4 Underground|Walking on the Edge||
-|Level 5|Heart of Fire||
-|Life Lost|Player Miss||
-|Game Over Screen|Game Over||
-|Level 6 Clock Tower|Out of Time||
-|Level 6 Dracula Fight|Nothing to Lose||
-|Level 6 Dracula Second Form|Black Night||
+|Level 1|Vampire Killer|The iconic Castlevania theme. Fast, heroic, and catchy—defines the identity of the series.|
+|Boss Theme|Poison Mind|A repetitive, aggressive boss theme for mid‑level enemies. Designed to raise adrenaline.|
+|End of each level|Stage Clear|A short celebratory jingle that plays after completing a level.|
+|Level 2  &  Level 4 Overground|Stalker|A darker, heavier theme used in Stage 4. Suggests deeper exploration and rising danger.|
+|Level 3|Wicked Child|One of the most beloved tracks. Energetic, adventurous, and stylish—perfectly captures Castlevania’s action‑gothic blend.|
+|Level 4 Underground|Walking on the Edge|A tense, rhythmic track for trap‑filled levels. Keeps the player alert and focused.|
+|Level 5|Heart of Fire|Fast, intense, and heroic. Used in later stages to convey urgency as you approach Dracula’s inner castle.|
+|Life Lost|Player Miss|A very short sound cue that plays when you lose a life.|
+|Game Over Screen|Game Over|A brief, sharp jingle that marks failure. Classic NES-style defeat sound.|
+|Level 6 Clock Tower|Out of Time|An unsettling, pressure-filled theme used in tricky platforming areas. Creates a sense of danger and countdown.|
+|Level 6 Dracula Fight|Nothing to Lose|A high‑tension boss theme for major battles. Fast-paced and relentless, perfect for climactic fights.|
+|Level 6 Dracula Second Form|Black Night|A dark, rhythmic theme used in transitions or menus. It sets the gothic tone of the adventure.|
 |After Defeating Dracula|All Clear|A short triumphant fanfare that plays after finishing the game. It signals victory and closure.|
-|End Credits|Voyager||
-|links|[wiki(remove)](https://castlevania.fandom.com/wiki/Category:Castlevania_Music_Tracks)||
-|links2|[test](https://downloads.khinsider.com/game-soundtracks/album/castlevania)||
+|End Credits|Voyager|Played after beating the Final Boss. A lighter, more melodic transition theme. Offers a brief emotional break after intense areas.|
 
-### 1. All Clear
-A short triumphant fanfare that plays after finishing the game. It signals victory and closure.
-### 2. Black Night
-A dark, rhythmic theme used in transitions or menus. It sets the gothic tone of the adventure.
-### 3. Game Over
-A brief, sharp jingle that marks failure. Classic NES-style defeat sound.
-### 4. Heart of Fire
-Fast, intense, and heroic. Used in later stages to convey urgency as you approach Dracula’s inner castle.
-### 5. Name Entry
-A soft, simple melody for entering your name. Calm and contrasting with the rest of the soundtrack.
-### 6. Nothing to Lose
-A high‑tension boss theme for major battles. Fast-paced and relentless, perfect for climactic fights.
-### 7. Out of Time
-An unsettling, pressure-filled theme used in tricky platforming areas. Creates a sense of danger and countdown.
-### 8. Player Miss
-A very short sound cue that plays when you lose a life.
-### 9. Poison Mind
-A repetitive, aggressive boss theme for mid‑level enemies. Designed to raise adrenaline.
-### 10. Prologue
-The game’s introduction theme. Atmospheric and mysterious, establishing the gothic mood.
-### 11. Stage Clear
-A short celebratory jingle that plays after completing a level.
-### 12. Stalker
-A darker, heavier theme used in Stage 4. Suggests deeper exploration and rising danger.
-### 13. Vampire Killer
-The iconic Castlevania theme. Fast, heroic, and catchy—defines the identity of the series.
-### 14. Voyager
-A lighter, more melodic transition theme. Offers a brief emotional break between intense areas.
-### 15. Walking on the Edge
-A tense, rhythmic track for trap‑filled levels. Keeps the player alert and focused.
-### 16. Wicked Child
-One of the most beloved tracks. Energetic, adventurous, and stylish—perfectly captures Castlevania’s action‑gothic blend.
-
-<<https://downloads.khinsider.com/game-soundtracks/album/castlevania
 ## SFX
-https://www.zophar.net/music/nintendo-nes-nsf/castlevania
+
 ### Player‑Related Effects
 #### Whip Effects
 |**Effect**|**Event that triggers it**|
