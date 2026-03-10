@@ -15,6 +15,79 @@ After his battle with Count Dracula, even though he was succesful in vanquishing
 # Analysis of each level
 
 difficulty, items/power-ups/enemies/bosses. Collision layout.
+
+## Level 1
+
+### Difficulty
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+
+
+## Level 2
+
+### Difficulty
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+## Level 3
+
+### Difficulty
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+## Level 4
+
+### Difficulty
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+## Level 5
+
+### Difficulty
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+## Level 6
+
+### Difficulty
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+## Dracula's Keep
+
+### Difficulty
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
 # Gameplay
 
 Describe the mechanics of how the player plays the game. What rules
