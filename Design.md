@@ -164,6 +164,70 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 
 # Gameplay
 
+Castlevania is a linear game where you have to reach the end of each stage and defeat the boss at the end of each of the 6 levels to proceed. The player can walk, jump, crouch and attack with his whip to accomplish so. As you go forward the enemies and obstacles you face off will get harder. The game has many secrets and strategies to help you beat the hardest challenges, letting you learn them through your various tries to be better each time until you can achieve your objective.
+
+## Difficulty
+
+The difficulty for this game is very high. Games from that era were tipically harder than they are nowadays as they wanted to make sure you could play them for a long time and the true length is much shorter than contemporary games. If you know what you're doing you could beat this game in about 30 minutes, but due to the difficulty you would have to try each level a lot of times before being able to beat them, especially if you didn't know where the secret items, weapons or best strategies are.
+
+Enemy patterns are fine placed to kill you after the first stages, bosses are brutal without the right strategies, pits kill you instantly, heals are scarce and in the later levels you die after only a few hits.  
+
+## Movement
+
+Your player character can walk, jump, crouch and go up and down stairs. You cannot do anything while crouching or attacking, jumping forces you in a fixed trajectory depending if you were pressing right, left or nothing and it cannot be changed after leaving the ground. Walk speed is quite slow, and hitting an enemy knocks you backwards. This makes moving and traversing the obstacles more deliberate and harder, as any misinput can lead to a hit and any miscalculated jump can lead to you falling off an insta-kill pit.
+
+## Checkpoints & Game Over
+
+Every time you lose a life you will return to the beginning of the stage, losing all power-ups you had, including your sub-weapon. Stages are tipically not very long and tend to have a few hidden power-ups available by breaking chandeliers. You start the game with 3 lifes and gain 1 after beating each boss. 
+
+Once you run out of lifes you are put in the Game Over Screen. Selecting Continue doesn't bring back to the start of the Stage and instead puts you back to the beginning of the level. This can cut your progress a considerable amount but it's a softer punishment than some other games of the same time, like the first Super Mario Bros, which forced you to begin from the start. 
+
+Thanks to this mechanics, every time you reach the end of a Stage it serves as a "soft" checkpoint, where you will return if you die and still have lifes; and every time you beat one of the bosses and collect the orb you would get a "hard" checkpoint, somewhere you will get even when you lose every life you had. Quitting the game forces you to start from the beginning. Dying still puts you in a very precarious situation as you will lose your upgrades and sub-weapons you had, making the game even harder than it was before.
+
+## Attacking
+
+### Magic Whip
+
+The Magic Whip you start the game with, "Vampire Killer", is the main weapon your player character will hold during the adventure. Pressing the B Button at any time will attack with it, attacking horizontally in front of you for 1 damage. Attacking with it locks you in place unless you were already in the air while doing so. You can also attack while being on stairs but choosing the direction to face can be a lot harder. The whip can be upgraded with Morning Stars, often found inside the candles. The Whip can be upgraded twice, the first time it will increase your damage and the second it will make it longer. It also visually changes into a metal chain with a spiky ball on the end. 
+
+### Sub-Weapons
+
+To deal with the enemies the game has a plethora of Sub-Weapons to find and use. They need hearts to be used which are found by breaking candles and defeating enemies. Sub-Weapons can be upgraded with Double and Triple Shot, power-ups often well hidden inside blocks or rarely dropped by enemies. This power-ups, respectively, let you use your Sub-Weapons twice or thrice at the same time, for example throwing 3 crosses before the first one has disappeared. To use the Sub-Weapons you have to hold Up on the D-Pad and press the B button. 
+
+#### Dagger
+
+Cost: 1 Heart
+
+Using it will throw a projectile horizontally until it hits an enemy. Deals 1 damage. It's fast and accurate, making a reliable weapon to take down some enemies but it can lack the power and versatility of other Sub-Weapons.
+
+#### Axe
+
+Cost 1 Heart
+
+Using it throws a powerful projectile in an upward and forward arc. Costs 1 heart. It can be useful to deal with enemies in different elevations than you and striking multiple of them at the same time if the angle allows for it, as it pierces everything.
+
+#### Boomerang / Cross
+
+Cost: 1 Heart
+
+Using it will throw the weapon forward and, after some distance it will come back to your hand. It pierces and can hit twice, potentially dealing twice the damage for the same cost. It was called Cross in the japanese release and in other games.
+
+#### Fire Bomb / Holy Water
+
+Cost: 1 Heart
+
+Throws a bottle of fire to the ground in front of you, creating a small pillar of fire that burns and stuns anything in place. The fire completely stuns anything inside while active, and also deals heavy damage, making it a powerful tool against most bosses, who can be trivialised by a well thrown Fire Bomb and enough Hearts. The fire of this Sub-Weapon can also serve as a barrier for fireballs.
+
+#### Watch / Pocket Watch
+
+Cost: 5 Hearts
+
+Activating it will freeze all enemies on screen in place for the duration of the Item. All Bosses but the first two (Phantom Bat and Queen Medusa) are immune to it, so it will be useless there. It's also more expensive than any other weapon, so you have to be careful to not run out of Hearts. It's useful in general traversing of stages, trivialising many enemy patterns by freezing them and letting you attack them without fear.
+
+### Pick Ups
+
+Items can be found through out the adventure to help you in your quest. Like Sub-Weapons they are found by hitting and breaking the candles of the walls.
+
 Describe the mechanics of how the player plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be
 raised, and what actions are fired for each event? It may be helpful to break the
