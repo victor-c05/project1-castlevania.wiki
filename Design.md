@@ -224,9 +224,23 @@ Cost: 5 Hearts
 
 Activating it will freeze all enemies on screen in place for the duration of the Item. All Bosses but the first two (Phantom Bat and Queen Medusa) are immune to it, so it will be useless there. It's also more expensive than any other weapon, so you have to be careful to not run out of Hearts. It's useful in general traversing of stages, trivialising many enemy patterns by freezing them and letting you attack them without fear.
 
-### Pick Ups
+### Other Pick Ups
 
-Items can be found through out the adventure to help you in your quest. Like Sub-Weapons they are found by hitting and breaking the candles of the walls.
+Items can be found through out the adventure to help you in your quest. Like Sub-Weapons they are found by hitting and breaking the candles of the walls. Some of these were already mentioned, like upgrades and hearts, but they are here in more depth.
+
+#### Small Heart - Gives 1 Heart. Most Candles drop 1.
+
+#### Large Heart - Gives 5 Hearts. Found sometimes in Candles.
+
+#### Cross / Rosary - Very rare Item. Instantly Kills any on-screen enemies.
+
+#### Invisibility Potion - Very rare Item. Makes you invulnerable for a short while.
+
+#### Morning Star - Upgrades your whip twice. 1st Time: Upgraded Damage   2nd Time: Upgraded Range
+
+#### Double Shot - Lets you use your sub-weapon twice before disappearing off-screen.
+
+#### Triple Shot - Lets you use your sub-weapon thrice before disappearing off-screen.
 
 Describe the mechanics of how the player plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be
