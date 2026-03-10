@@ -20,9 +20,6 @@ After his battle with Count Dracula, even though he was succesful in vanquishing
 <summary><h1>Analysis of each level</h1></summary>
 
 
-difficulty, items/power-ups/enemies/bosses. Collision layout.
-
-
 ## Level 1 - Breaking Into the Castle
 
 #### Difficulty: Low
@@ -88,7 +85,7 @@ A section with harder patterns of enemies compared of what came before. The new 
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Mummy Man </h3> ||HP: 12 <br> Points: 3000 <br> Atk: 3|<img width="40" height="98" alt="image" src="https://github.com/user-attachments/assets/cc980b2f-ef79-40a2-87bd-56bd6e120fa7" />|
+| <h3> Mummy Man </h3> |Immune to the Watch. Both of them have effectively half of the Boss HP bar and will go down respectively. They start at both sides of the arena and will throw bandage balls periodically. There's a hidden Pork Chop Item inside the left part in the arena that can help if you are low hp and good sub-weapons for this fight are the Holy Water and the Cross. Generally it's recommended to place yourself so both of them are at the same side.|HP: 12 <br> Points: 3000 <br> Atk: 3|<img width="40" height="98" alt="image" src="https://github.com/user-attachments/assets/cc980b2f-ef79-40a2-87bd-56bd6e120fa7" />|
 
 ### Power-ups & Items
 
@@ -111,7 +108,7 @@ There is a considerable difficulty spike in this level. After falling down the a
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Frankenstein & Igor </h3> ||HP: 12 <br> Points: 5000 <br> Atk: 4|<img width="40" height="118" alt="image" src="https://github.com/user-attachments/assets/db221bfe-b476-4141-b6a0-6152c9c347e5" />|
+| <h3> Frankenstein & Igor </h3> |They are immune to the Watch. Igor has the same sprite as a Hunchback, but will hop around the stage and shoot fireballs at the player. Hitting him will stun him momentarily but to actually damage this boss you will have to attack Frankestein. With the Holy Water sub-weapon you can stun both of them at the same time, giving you an easy victory.|HP: 12 <br> Points: 5000 <br> Atk: 4|<img width="40" height="118" alt="image" src="https://github.com/user-attachments/assets/db221bfe-b476-4141-b6a0-6152c9c347e5" />|
 
 ### Power-ups & Items
 
@@ -135,7 +132,7 @@ The enemy in this area are difficult to take care of unless you are properly pre
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Grim Reaper </h3> ||HP: 12 <br> Points: 7000 <br> Atk: 4|<img width="80" height="98" alt="image" src="https://github.com/user-attachments/assets/446ef1d8-d62b-475d-af1c-8c575e96acfa" />|
+| <h3> Grim Reaper </h3> |He flies around the screen while summoning Scythe projectiles from various points on the screen. An easy strategy to defeat him is with the Holy Water: start the fight and before he spawns in throw a Holy Water on the platform in the right, stunning and damaging him constantly. It is considered one of the hardest fights in the game as his projectiles are very hard to dodge and deal a lot of damage.|HP: 12 <br> Points: 7000 <br> Atk: 4|<img width="80" height="98" alt="image" src="https://github.com/user-attachments/assets/446ef1d8-d62b-475d-af1c-8c575e96acfa" />|
 
 ### Power-ups & Items
 
@@ -157,12 +154,13 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 
 ||Boss|Description|Stats|Sprite|
 |:---:|:---:|:----|:---:|:---:|
-|Phase 1| <h3> Dracula </h3> ||HP: 16 <br> Atk: 4|<img width="60" height="107" alt="image" src="https://github.com/user-attachments/assets/07a1ec5d-e4d1-401c-b1d4-38d8572cf604" />|
-|Phase 2| <h3> Spirit of Dracula </h3>||HP: 32 <br> Points: 50000 <br> Atk: 4|<img width="60" height="99" alt="image" src="https://github.com/user-attachments/assets/c9d2ac8c-5def-46fa-9993-2ad1ff782c79" />|
+|Phase 1| <h3> Dracula </h3> |The first phase of Dracula. His only damageable hitbox is in his head and he's immune to the Watch and Holy Water. To hit him you will have to position yourself at about a whip length, jump above his triple fireballs just as he shoots them and hit him in the head. He takes 1 damage every time so you will have to do it 16 times before he falls. Every time he shoots the fireballs he teleports away and reappears after a short while. It's possible to hit him twice before he teleports but it's hard and risky. He can teleport somewhere random on the screen or on top of you. If he does the latter, react and move to wherever Dracula is facing to, if you walk towards his back you will get hurt. |HP: 16 <br> Atk: 4|<img width="60" height="107" alt="image" src="https://github.com/user-attachments/assets/07a1ec5d-e4d1-401c-b1d4-38d8572cf604" />|
+|Phase 2| <h3> Spirit of Dracula </h3>|The Spirit of Dracula (or the Cookie Monster, as fans call him affectionately) will start after defeating the first phase, transforming into a monstruous version of himself. He leaps around the room and shoots groups of three fireballs occassionally. He can be very hard to dodge as his jumps vary in height. An easy strategy for this fight is to bring Holy Water in this fight as, unlike his First Phase, his body is not immune to it. When the fight starts you can throw it to his feet, stunning him, jump and whip him in the head, then repeat until he's dead. |HP: 32 <br> Points: 50000 <br> Atk: 4|<img width="60" height="99" alt="image" src="https://github.com/user-attachments/assets/c9d2ac8c-5def-46fa-9993-2ad1ff782c79" />|
 
 ### Power-ups & Items
 
 </details>
+
 
 # Gameplay
 
