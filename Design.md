@@ -4,7 +4,11 @@
 <br>
 <br>
 
-The game happens in 1961, exactly a century after the events of Belmont's Revenge (the sequel of Castlevania Adventures for the game boy), which let Translylvania enjoy peace thanks to Christopher Belmont vanquishing Count Dracula. The village celebrated their fortune with an Easter celebration in honor of the resurrection of Jesus Christ but, every century, his power weakened and the hearts of men turned black as they yearned for chaos and destruction. It was during this time that hey managed to revive Count Dracula and his castle, which had fallen a hundred years ago, reappered in Transylvania, with legions of loyal minions reformed. <br>
+You play as Simon Belmont, a Vampire Hunter with the quest to kill Count Dracula, who has returned after 100 years, beating along the way countless hordes of his minions and his most powerful allies. 
+
+Castlevania, a game for the NES and the first of the saga, doesn't introduce a large history at first glance but as more games were released the lore of the franchise expanded enormously, and some of the later games added context to what happens in the first Castlevania, explaining a lot about everything surrounding the events happening to Simon Belmont, his magic whip and his eternal fight against Count Dracula.<br><br>
+
+The game takes place in 1961, exactly a century after the events of Belmont's Revenge (the sequel of Castlevania Adventures for the game boy), which let Translylvania enjoy peace thanks to Christopher Belmont vanquishing Count Dracula. The village celebrated their fortune with an Easter celebration in honor of the resurrection of Jesus Christ but, every century, his power weakened and the hearts of men turned black as they yearned for chaos and destruction. It was during this time that hey managed to revive Count Dracula and his castle, which had fallen a hundred years ago, reappered in Transylvania, with legions of loyal minions reformed. <br>
 
 
 You play as Simon Belmont, the descendant of Christopher Belmont, which has the duty to bring peace and stability by destroying Dracula, as he is the one holding the Vampire Killer whip. Dracula was stronger each time he revived but Simon didn't waver and managed to prove his courage by defeating the monsters and traps of Dracula's castle and killing the Count himself, again.  
