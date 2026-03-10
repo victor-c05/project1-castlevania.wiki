@@ -130,3 +130,7 @@ https://www.zophar.net/music/nintendo-nes-nsf/castlevania
 |Unpause|Resuming the game|
 
 ## File links
+
+Download Sound Effects: [[FLAC]](https://github.com/victor-c05/project1-castlevania/tree/e5ae2b41f8ef5d8e46145fe614f8c083a85f8f62/wiki%20files/music%20%26%20sfx/sfx/flac) [[OGG]](https://github.com/victor-c05/project1-castlevania/tree/e5ae2b41f8ef5d8e46145fe614f8c083a85f8f62/wiki%20files/music%20%26%20sfx/sfx/ogg)
+
+Download Original Soundtrack: [[FLAC]](https://github.com/victor-c05/project1-castlevania/tree/e5ae2b41f8ef5d8e46145fe614f8c083a85f8f62/wiki%20files/music%20%26%20sfx/soundtrack/FLAC)[[OGG]](https://github.com/victor-c05/project1-castlevania/tree/e5ae2b41f8ef5d8e46145fe614f8c083a85f8f62/wiki%20files/music%20%26%20sfx/soundtrack/ogg)
