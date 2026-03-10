@@ -6,9 +6,9 @@ Castlevania is a action-platformer game that was developed by Konami in 1986. It
 ## People involved
 ![vk_vampire](https://github.com/victor-c05/project1-castlevania/blob/b8f533a85b81ba72b2166479430ab1e8db577dc4/wiki%20files/art/vampire_killer/vk_vampire.jpg)
 
-José Riviere
-
 Víctor Cayuela
+
+José Riviere?
 
 ## Index
 
