@@ -56,7 +56,7 @@ A tense, rhythmic track for trap‑filled levels. Keeps the player alert and foc
 One of the most beloved tracks. Energetic, adventurous, and stylish—perfectly captures Castlevania’s action‑gothic blend.
 
 <<https://downloads.khinsider.com/game-soundtracks/album/castlevania
-## FX
+## SFX
 https://www.zophar.net/music/nintendo-nes-nsf/castlevania
 ### Player‑Related Effects
 #### Whip Effects
