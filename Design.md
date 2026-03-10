@@ -64,7 +64,7 @@ A more vertical level where you have to climb a tower climbing stairs, jumping o
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Queen Medusa </h3> |Start as a statue and reveal themselves when you reach the end of the room. She flies around the room slowly and periodically spawns snakes. Having Holy Water, the Watch or the Cross is recommended||<img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/a1557ba1-3e81-4252-9f4b-9a57d6a6c5c9" />|
+| <h3> Queen Medusa </h3> |Start as a statue and reveal themselves when you reach the end of the room. She flies around the room slowly and periodically spawns snakes. Having Holy Water, the Watch or the Cross is recommended|HP: 12 <br> Points: 3000 <br> Atk: 2|<img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/a1557ba1-3e81-4252-9f4b-9a57d6a6c5c9" />|
 
 ### Power-ups & Items
 
@@ -88,7 +88,7 @@ A section with harder patterns of enemies compared of what came before. The new 
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Mummy Man </h3> |||<img width="40" height="98" alt="image" src="https://github.com/user-attachments/assets/cc980b2f-ef79-40a2-87bd-56bd6e120fa7" />|
+| <h3> Mummy Man </h3> ||HP: 12 <br> Points: 3000 <br> Atk: 3|<img width="40" height="98" alt="image" src="https://github.com/user-attachments/assets/cc980b2f-ef79-40a2-87bd-56bd6e120fa7" />|
 
 ### Power-ups & Items
 
@@ -111,7 +111,7 @@ There is a considerable difficulty spike in this level. After falling down the a
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Frankenstein & Igor </h3> |||<img width="40" height="118" alt="image" src="https://github.com/user-attachments/assets/db221bfe-b476-4141-b6a0-6152c9c347e5" />|
+| <h3> Frankenstein & Igor </h3> ||HP: 12 <br> Points: 5000 <br> Atk: 4|<img width="40" height="118" alt="image" src="https://github.com/user-attachments/assets/db221bfe-b476-4141-b6a0-6152c9c347e5" />|
 
 ### Power-ups & Items
 
@@ -135,7 +135,7 @@ The enemy in this area are difficult to take care of unless you are properly pre
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Grim Reaper </h3> |||<img width="80" height="98" alt="image" src="https://github.com/user-attachments/assets/446ef1d8-d62b-475d-af1c-8c575e96acfa" />|
+| <h3> Grim Reaper </h3> ||HP: 12 <br> Points: 7000 <br> Atk: 4|<img width="80" height="98" alt="image" src="https://github.com/user-attachments/assets/446ef1d8-d62b-475d-af1c-8c575e96acfa" />|
 
 ### Power-ups & Items
 
@@ -157,8 +157,8 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 
 ||Boss|Description|Stats|Sprite|
 |:---:|:---:|:----|:---:|:---:|
-|Phase 1| <h3> Dracula </h3> |||<img width="60" height="107" alt="image" src="https://github.com/user-attachments/assets/07a1ec5d-e4d1-401c-b1d4-38d8572cf604" />|
-|Phase 2| <h3> Spirit of Dracula </h3>|||<img width="60" height="99" alt="image" src="https://github.com/user-attachments/assets/c9d2ac8c-5def-46fa-9993-2ad1ff782c79" />|
+|Phase 1| <h3> Dracula </h3> ||HP: 16 <br> Atk: 4|<img width="60" height="107" alt="image" src="https://github.com/user-attachments/assets/07a1ec5d-e4d1-401c-b1d4-38d8572cf604" />|
+|Phase 2| <h3> Spirit of Dracula </h3>||HP: 32 <br> Points: 50000 <br> Atk: 4|<img width="60" height="99" alt="image" src="https://github.com/user-attachments/assets/c9d2ac8c-5def-46fa-9993-2ad1ff782c79" />|
 
 ### Power-ups & Items
 
