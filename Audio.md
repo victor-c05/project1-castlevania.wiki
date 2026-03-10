@@ -10,7 +10,7 @@
 |End of each level|Stage Clear||
 |Level 2  &  Level 4 Overground|Stalker||
 |Level 3|Wicked Child||
-|Level 4 Underground||
+|Level 4 Underground|Walking on the Edge||
 |Level 5|Heart of Fire||
 |Life Lost|Player Miss||
 |Game Over Screen|Game Over||
