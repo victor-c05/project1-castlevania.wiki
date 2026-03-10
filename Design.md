@@ -32,10 +32,10 @@ Introductory level of the game. Leaves you room to experiment with the controls,
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Zombie|Appears only in the first stage. They are weak and have simple behavior, but more keep coming in small groups||
-|Black Leopard|Appear in the first stage. They start stationary and start running once the player gets too close||
-|Vampire Bat|They come from outside the screen flying in a wavy pattern||
-|Fish Man|They jump from under the screen and walk right and left, periodically throwing fireballs||
+|Zombie|Appears only in the first stage. They are weak and have simple behavior, but more keep coming in small groups|<img width="40" height="80" alt="image" src="https://github.com/user-attachments/assets/03ec34b1-4cf0-4fa3-830d-5f2b44d28e7f" />|
+|Black Leopard|Appear in the first stage. They start stationary and start running once the player gets too close|<img width="80" height="32" alt="image" src="https://github.com/user-attachments/assets/54f0d207-335a-4361-b822-97056e40b760" />|
+|Vampire Bat|They come from outside the screen flying in a wavy pattern|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/ddd3e423-0fcf-468a-85df-2df8abd28036" />|
+|Fish Man|They jump from under the screen and walk right and left, periodically throwing fireballs|<img width="40" height="71" alt="image" src="https://github.com/user-attachments/assets/3735e296-d207-4ad3-ae75-38da2195fe73" />|
 
 ### Boss
 
@@ -54,17 +54,17 @@ A more vertical level where you have to climb a tower climbing stairs, jumping o
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Black Knight|They are slow but can take more than 1 hit. Range weapons are recommended||
-|Vampire Bat|They start hanging in the ceiling and charge you when you get close||
-|Medusa|Also called Medusa Heads. Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can dispatch them with the whip but it is recommended you jump above them||
-|Ghost|They home towards the player and keep following them until taken out||
-|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip||
+|Black Knight|They are slow but can take more than 1 hit. Range weapons are recommended|<img width="40" height="80" alt="image" src="https://github.com/user-attachments/assets/60234268-e02e-4756-9410-b33f05dd0eed" />|
+|Vampire Bat|They start hanging in the ceiling and charge you when you get close|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/b6f8ae20-c0ea-4e7a-b015-19c3f210e451" />|
+|Medusa|Also called Medusa Heads. Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can dispatch them with the whip but it is recommended you jump above them|<img width="40" height="38" alt="image" src="https://github.com/user-attachments/assets/e31c28f9-719e-425d-ba57-234c970bcb25" />|
+|Ghost|They home towards the player and keep following them until taken out|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/883930c1-f377-42eb-90da-011afc78b008" />|
+|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip|<img width="40" height="73" alt="image" src="https://github.com/user-attachments/assets/aa55da56-1d9f-4cd2-b969-ccc5400b7fc4" />|
 
 ### Boss
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Queen Medusa </h3> |Start as a statue and reveal themselves when you reach the end of the room. She flies around the room slowly and periodically spawns snakes. Having Holy Water, the Watch or the Cross is recommended|||
+| <h3> Queen Medusa </h3> |Start as a statue and reveal themselves when you reach the end of the room. She flies around the room slowly and periodically spawns snakes. Having Holy Water, the Watch or the Cross is recommended||<img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/a1557ba1-3e81-4252-9f4b-9a57d6a6c5c9" />|
 
 ### Power-ups & Items
 
@@ -77,18 +77,18 @@ A section with harder patterns of enemies compared of what came before. The new 
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Ghost|They home towards the player and keep following them until taken out||
-|Hunchback|They are stationary when first appearing. After a short while they will jump towards the player, hopping eratically until you dispatch them||
-|White Skeleton|Keeps away from the player while throwing a number of bones in an arc||
-|Raven|They start stationary, activating when you get close to them. They will attack you unpredactibly so it's good taking them out as soon as you can||
-|Medusa|Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can jump over them or crouch under||
-|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip||
+|Ghost|They home towards the player and keep following them until taken out|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/883930c1-f377-42eb-90da-011afc78b008" />|
+|Hunchback|They are stationary when first appearing. After a short while they will jump towards the player, hopping eratically until you dispatch them|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/5e3675a4-01e2-4481-afbd-7e3d46d84dbe" />|
+|White Skeleton|Keeps away from the player while throwing a number of bones in an arc|<img width="40" height="78" alt="image" src="https://github.com/user-attachments/assets/71c17750-88ec-4254-8e98-1578ca85c842" />|
+|Raven|They start stationary, activating when you get close to them. They will attack you unpredactibly so it's good taking them out as soon as you can|<img width="40" height="38" alt="image" src="https://github.com/user-attachments/assets/9409d5e5-c036-4fe6-9af9-bd5a5e9dd9f8" />|
+|Medusa|Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can jump over them or crouch under|<img width="40" height="38" alt="image" src="https://github.com/user-attachments/assets/e31c28f9-719e-425d-ba57-234c970bcb25" />|
+|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip|<img width="40" height="73" alt="image" src="https://github.com/user-attachments/assets/aa55da56-1d9f-4cd2-b969-ccc5400b7fc4" />|
 
 ### Boss
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Mummy Man </h3> ||||
+| <h3> Mummy Man </h3> |||<img width="40" height="98" alt="image" src="https://github.com/user-attachments/assets/cc980b2f-ef79-40a2-87bd-56bd6e120fa7" />|
 
 ### Power-ups & Items
 
@@ -101,17 +101,17 @@ There is a considerable difficulty spike in this level. After falling down the a
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Vampire Bat|They come from outside the screen flying in a wavy pattern||
-|Fish Man|They jump from under the screen and walk right and left, periodically throwing fireballs||
-|Eagle|They appear after the Underground Section. They carry and deploy Hunchback to your position, so take them out as soon as you can||
-|Hunchback|They jump towards the player, hopping eratically until you dispatch them||
-|Skele-Dragon|They move in an up and down patter while being chained to a wall and shoot fireballs towards the player. They have a lot of hp and drop a lot of hearts when defeated||
+|Vampire Bat|They come from outside the screen flying in a wavy pattern|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/b6f8ae20-c0ea-4e7a-b015-19c3f210e451" />|
+|Fish Man|They jump from under the screen and walk right and left, periodically throwing fireballs|<img width="40" height="71" alt="image" src="https://github.com/user-attachments/assets/5698cad0-e2a1-4266-95cc-c2aa5574421f" />|
+|Eagle|They appear after the Underground Section. They carry and deploy Hunchback to your position, so take them out as soon as you can|<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/9adc78fb-c6c3-4ff6-942a-2b8b94920c4f" />||
+|Hunchback|They jump towards the player, hopping eratically until you dispatch them|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/5e3675a4-01e2-4481-afbd-7e3d46d84dbe" />|
+|Skele-Dragon|They move in an up and down patter while being chained to a wall and shoot fireballs towards the player. They have a lot of hp and drop a lot of hearts when defeated|<img width="80" height="44" alt="image" src="https://github.com/user-attachments/assets/6a71133b-e910-4666-9941-9abf5424ea4b" />|
 
 ### Boss 
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Frankenstein & Igor </h3> ||||
+| <h3> Frankenstein & Igor </h3> |||<img width="40" height="118" alt="image" src="https://github.com/user-attachments/assets/db221bfe-b476-4141-b6a0-6152c9c347e5" />|
 
 ### Power-ups & Items
 
@@ -124,18 +124,18 @@ The enemy in this area are difficult to take care of unless you are properly pre
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Hunchback|They jump towards the player, hopping eratically until you dispatch them||
-|White Skeleton|Keeps away from the player while throwing a number of bones in an arc||
-|Red Skeleton|They walk slowly but keep rising up after being revived. They share the same sprite as the White Skeleton, recolored||
-|Axe Man|They throw an axe that returns like a boomerang, similar to your cross. They can throw it chest or foot height. They have a lot of hp and walk backwards as you approach them, but good timed whips or sub-weapons can take them out||
-|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip||
-|Medusa|Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can jump over them or crouch under||
+|Hunchback|They jump towards the player, hopping eratically until you dispatch them|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/5e3675a4-01e2-4481-afbd-7e3d46d84dbe" />|
+|White Skeleton|Keeps away from the player while throwing a number of bones in an arc|<img width="40" height="78" alt="image" src="https://github.com/user-attachments/assets/71c17750-88ec-4254-8e98-1578ca85c842" />|
+|Red Skeleton|They walk slowly but keep rising up after being revived. They share the same sprite as the White Skeleton, recolored|<img width="40" height="78" alt="image" src="https://github.com/user-attachments/assets/c123d017-90f0-4490-a901-882e5c6fd1fe" />|
+|Axe Man|They throw an axe that returns like a boomerang, similar to your cross. They can throw it chest or foot height. They have a lot of hp and walk backwards as you approach them, but good timed whips or sub-weapons can take them out|<img width="40" height="60" alt="image" src="https://github.com/user-attachments/assets/6d7dc79f-6cb3-47ef-aa01-75dab3feef34" />|
+|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip|<img width="40" height="73" alt="image" src="https://github.com/user-attachments/assets/aa55da56-1d9f-4cd2-b969-ccc5400b7fc4" />|
+|Medusa|Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can jump over them or crouch under|<img width="40" height="38" alt="image" src="https://github.com/user-attachments/assets/e31c28f9-719e-425d-ba57-234c970bcb25" />|
 
 ### Boss
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Grim Reaper </h3> ||||
+| <h3> Grim Reaper </h3> |||<img width="80" height="98" alt="image" src="https://github.com/user-attachments/assets/446ef1d8-d62b-475d-af1c-8c575e96acfa" />|
 
 ### Power-ups & Items
 
@@ -148,17 +148,17 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Phantom Bat|They are the boss of the first level. There are five of them in the first stage of the level above platfors you will have to jump from and to.||
-|White Skeleton|Keeps away from the player while throwing a number of bones in an arc||
-|Eagle|They appear after the Underground Section. They carry and deploy Hunchback to your position, so take them out as soon as you can||
-|Hunchback|They jump towards the player, hopping eratically until you dispatch them||
+|Phantom Bat|They are the boss of the first level. There are five of them in the first stage of the level above platfors you will have to jump from and to.|<img width="80" height="48" alt="image" src="https://github.com/user-attachments/assets/672ddbc5-5f54-4a3e-b29c-52f6f3c5edbd" />|
+|White Skeleton|Keeps away from the player while throwing a number of bones in an arc|<img width="40" height="78" alt="image" src="https://github.com/user-attachments/assets/71c17750-88ec-4254-8e98-1578ca85c842" />|
+|Eagle|They appear after the Underground Section. They carry and deploy Hunchback to your position, so take them out as soon as you can|<img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/9adc78fb-c6c3-4ff6-942a-2b8b94920c4f" />|
+|Hunchback|They jump towards the player, hopping eratically until you dispatch them|<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/5e3675a4-01e2-4481-afbd-7e3d46d84dbe" />|
 
 ### Boss
 
 ||Boss|Description|Stats|Sprite|
 |:---:|:---:|:----|:---:|:---:|
-|Phase 1| <h3> Dracula </h3> ||||
-|Phase 2| <h3> Spirit of Dracula </h3>||||
+|Phase 1| <h3> Dracula </h3> |||<img width="60" height="107" alt="image" src="https://github.com/user-attachments/assets/07a1ec5d-e4d1-401c-b1d4-38d8572cf604" />|
+|Phase 2| <h3> Spirit of Dracula </h3>|||<img width="60" height="99" alt="image" src="https://github.com/user-attachments/assets/c9d2ac8c-5def-46fa-9993-2ad1ff782c79" />|
 
 ### Power-ups & Items
 
