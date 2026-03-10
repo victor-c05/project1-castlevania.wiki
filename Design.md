@@ -32,7 +32,10 @@ Introductory level of the game. Leaves you room to experiment with the controls,
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-||||
+|Zombie|||
+|Black Leopard|||
+|Vampire Bat|||
+|Fish Man|||
 
 ### Boss
 
@@ -51,7 +54,11 @@ A more vertical level where you have to climb a tower climbing stairs, jumping o
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-||||
+|Black Knight|||
+|Vampire Bat|||
+|Medusa|||
+|Ghost|||
+|Dragon Skull Cannon|||
 
 ### Boss
 
@@ -70,13 +77,18 @@ A section with harder patterns of enemies compared of what came before. The new 
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-||||
+|Ghost|||
+|Hunchback|||
+|White Skeleton|||
+|Raven|||
+|Medusa|||
+|Dragon Skull Cannon|||
 
 ### Boss
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Mummies </h3> ||||
+| <h3> Mummy Man </h3> ||||
 
 ### Power-ups & Items
 
@@ -89,7 +101,11 @@ There is a considerable difficulty spike in this level. After falling down the a
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-||||
+|Vampire Bat|||
+|Fish Man|||
+|Eagle|||
+|Hunchback|||
+|Skele-Dragon|||
 
 ### Boss 
 
@@ -108,13 +124,18 @@ The enemy in this area are difficult to take care of unless you are properly pre
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-||||
+|Hunchback|||
+|White Skeleton|||
+|Red Skeleton|||
+|Axe Man|||
+|Dragon Skull Cannon|||
+|Medusa|||
 
 ### Boss
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Death </h3> ||||
+| <h3> Grim Reaper </h3> ||||
 
 ### Power-ups & Items
 
@@ -127,7 +148,10 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-||||
+|Phantom Bat|||
+|White Skeleton|||
+|Eagle|||
+|Hunchback|||
 
 ### Boss
 
