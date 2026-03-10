@@ -179,7 +179,17 @@ Castlevania was released for the NES and as such its controls are thought out wi
 
 You moved your character with the Control Pad (or D-Pad), letting you move left or right, crouching, going up stairs and using sub-weapons. You attacked with the B Button, using it plainly would attack with the whip and pressing it while holding up in D-Pad would use your currently held sub-weapon. You jumped with the A Button, being able to jump wile moving to the left or right to jump in those directions. The Start Button was used to begin and pause the game. The Select Button was unused.
 
-In Castlevania I you could not move your character while attacking with your whip or using sub-weapons, and jumping would lock your direction until you reached the floor again. This forced the players to carefully plan each movement as any rogue button press could lead to your death. 
+In Castlevania I you could not move your character while attacking with your whip or using sub-weapons, and jumping would lock your direction until you reached the floor again. This forced the players to carefully plan each movement as any rogue button press could lead to your death.
+
+|Control|Description|
+|----|-----|
+|D-Pad <br> ← → | Moving Left / Right|
+|D-Pad <br> ↓ | Crouching / Going down stairs |
+|D-Pad <br> ↑ | Going up stairs |
+|A Button| Jump <br> Hold right ← or left → to jump in that direction|
+|B Button| Attack (Whip) |
+|D-Pad ↑ + B Button | Use Sub-Weapon | 
+|Start Button | Start the Game |
 
 <img width="499" height="375" alt="Captura de pantalla 2026-03-09 144324" src="https://github.com/user-attachments/assets/fcb99924-d2b9-494c-9b7b-1e4f5d4ddd50" />
 
