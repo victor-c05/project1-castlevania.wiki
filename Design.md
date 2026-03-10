@@ -32,16 +32,16 @@ Introductory level of the game. Leaves you room to experiment with the controls,
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Zombie|||
-|Black Leopard|||
-|Vampire Bat|||
-|Fish Man|||
+|Zombie|Appears only in the first stage. They are weak and have simple behavior, but more keep coming in small groups||
+|Black Leopard|Appear in the first stage. They start stationary and start running once the player gets too close||
+|Vampire Bat|They come from outside the screen flying in a wavy pattern||
+|Fish Man|They jump from under the screen and walk right and left, periodically throwing fireballs||
 
 ### Boss
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Phantom Bat </h3> ||stats||
+| <h3> Phantom Bat </h3> |Flies above the player and charges them periodically. Sometimes throws fireballs. It can be hard to hit with the whip but can be taken easily with the Watch or the Axe|HP: 12 <br> Points: 3000 <br> Atk: 2|<img width="80" height="48" alt="image" src="https://github.com/user-attachments/assets/672ddbc5-5f54-4a3e-b29c-52f6f3c5edbd" />|
 
 ### Power-ups & Items
 
@@ -54,17 +54,17 @@ A more vertical level where you have to climb a tower climbing stairs, jumping o
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Black Knight|||
-|Vampire Bat|||
-|Medusa|||
-|Ghost|||
-|Dragon Skull Cannon|||
+|Black Knight|They are slow but can take more than 1 hit. Range weapons are recommended||
+|Vampire Bat|They start hanging in the ceiling and charge you when you get close||
+|Medusa|Also called Medusa Heads. Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can dispatch them with the whip but it is recommended you jump above them||
+|Ghost|They home towards the player and keep following them until taken out||
+|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip||
 
 ### Boss
 
 |Boss|Description|Stats|Sprite|
 |:---:|:---|:---:|:---:|
-| <h3> Queen Medusa </h3> ||||
+| <h3> Queen Medusa </h3> |Start as a statue and reveal themselves when you reach the end of the room. She flies around the room slowly and periodically spawns snakes. Having Holy Water, the Watch or the Cross is recommended|||
 
 ### Power-ups & Items
 
@@ -77,12 +77,12 @@ A section with harder patterns of enemies compared of what came before. The new 
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Ghost|||
-|Hunchback|||
-|White Skeleton|||
-|Raven|||
-|Medusa|||
-|Dragon Skull Cannon|||
+|Ghost|They home towards the player and keep following them until taken out||
+|Hunchback|They are stationary when first appearing. After a short while they will jump towards the player, hopping eratically until you dispatch them||
+|White Skeleton|Keeps away from the player while throwing a number of bones in an arc||
+|Raven|They start stationary, activating when you get close to them. They will attack you unpredactibly so it's good taking them out as soon as you can||
+|Medusa|Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can jump over them or crouch under||
+|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip||
 
 ### Boss
 
@@ -101,11 +101,11 @@ There is a considerable difficulty spike in this level. After falling down the a
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Vampire Bat|||
-|Fish Man|||
-|Eagle|||
-|Hunchback|||
-|Skele-Dragon|||
+|Vampire Bat|They come from outside the screen flying in a wavy pattern||
+|Fish Man|They jump from under the screen and walk right and left, periodically throwing fireballs||
+|Eagle|They appear after the Underground Section. They carry and deploy Hunchback to your position, so take them out as soon as you can||
+|Hunchback|They jump towards the player, hopping eratically until you dispatch them||
+|Skele-Dragon|They move in an up and down patter while being chained to a wall and shoot fireballs towards the player. They have a lot of hp and drop a lot of hearts when defeated||
 
 ### Boss 
 
@@ -124,12 +124,12 @@ The enemy in this area are difficult to take care of unless you are properly pre
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Hunchback|||
-|White Skeleton|||
-|Red Skeleton|||
-|Axe Man|||
-|Dragon Skull Cannon|||
-|Medusa|||
+|Hunchback|They jump towards the player, hopping eratically until you dispatch them||
+|White Skeleton|Keeps away from the player while throwing a number of bones in an arc||
+|Red Skeleton|They walk slowly but keep rising up after being revived. They share the same sprite as the White Skeleton, recolored||
+|Axe Man|They throw an axe that returns like a boomerang, similar to your cross. They can throw it chest or foot height. They have a lot of hp and walk backwards as you approach them, but good timed whips or sub-weapons can take them out||
+|Dragon Skull Cannon|Stationary turrets. They shoot two fireballs at an irregular interval and have lots of hp. With good positioning you can keep attacking them and destroy the fireballs with your whip||
+|Medusa|Appear opposite from where you're looking at, approach you in a wide wavy pattern. You can jump over them or crouch under||
 
 ### Boss
 
@@ -148,10 +148,10 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 
 |Enemy|Description|Sprite|
 |:---:|:----------|:----:|
-|Phantom Bat|||
-|White Skeleton|||
-|Eagle|||
-|Hunchback|||
+|Phantom Bat|They are the boss of the first level. There are five of them in the first stage of the level above platfors you will have to jump from and to.||
+|White Skeleton|Keeps away from the player while throwing a number of bones in an arc||
+|Eagle|They appear after the Underground Section. They carry and deploy Hunchback to your position, so take them out as soon as you can||
+|Hunchback|They jump towards the player, hopping eratically until you dispatch them||
 
 ### Boss
 
