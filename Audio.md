@@ -2,9 +2,9 @@
 
 |**Section**|**Music**|**Description**|
 |:------:|:---:|:-----:|
-||||
+|               |                                                           ||
 |Name Entry Screen (JP only)|[Underground](https://github.com/victor-c05/project1-castlevania/blob/f7d72eb99d3591a6ca20c98cece7398a1fe0d608/wiki%20files/music%20%26%20sfx/soundtrack/FLAC/01%20Underground.flac)|Featured in the Name Entry Screen at the start of Castlevania for the Famicon. Outside of Japan this screen didn't get included, alongside the track.|
-|Intro Theme|Prologue<br> [[FLAC]](https://www.youtube.com/watch?v=dQw4w9WgXcQ) [[OGG]](https://www.youtube.com/watch?v=dQw4w9WgXcQ)|Plays immediately after pressing start, during the Intro Cutscene before Gameplay.|
+|Intro Theme|Prologue<br> [`FLAC`](https://www.youtube.com/watch?v=dQw4w9WgXcQ) [`OGG`](https://www.youtube.com/watch?v=dQw4w9WgXcQ)|Plays immediately after pressing start, during the Intro Cutscene before Gameplay.|
 |Level 1|Vampire Killer||
 |Boss Theme|Poison Mind||
 |End of each level|Stage Clear||
@@ -19,8 +19,8 @@
 |Level 6 Dracula Second Form|Black Night||
 |After Defeating Dracula|All Clear|A short triumphant fanfare that plays after finishing the game. It signals victory and closure.|
 |End Credits|Voyager||
-|links|https://castlevania.fandom.com/wiki/Category:Castlevania_Music_Tracks||
-|links2|https://downloads.khinsider.com/game-soundtracks/album/castlevania||
+|links|[wiki(remove)](https://castlevania.fandom.com/wiki/Category:Castlevania_Music_Tracks)||
+|links2|[test](https://downloads.khinsider.com/game-soundtracks/album/castlevania)||
 
 ### 1. All Clear
 A short triumphant fanfare that plays after finishing the game. It signals victory and closure.
