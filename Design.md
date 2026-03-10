@@ -19,19 +19,10 @@ After his battle with Count Dracula, even though he was succesful in vanquishing
 difficulty, items/power-ups/enemies/bosses. Collision layout.
 
 
-## Level 1 
+## Level 1 - Breaking Into the Castle
 
-### Difficulty
-
-### Enemies
-
-### Boss
-
-### Power-ups & Items
-
-## Level 2
-
-### Difficulty
+#### Difficulty: Low
+Introductory level of the game. Leaves you room to experiment with the controls, defeat easy enemies and find your first sub-weapons.
 
 ### Enemies
 
@@ -39,19 +30,10 @@ difficulty, items/power-ups/enemies/bosses. Collision layout.
 
 ### Power-ups & Items
 
-## Level 3
+## Level 2 - Tower
 
-### Difficulty
-
-### Enemies
-
-### Boss
-
-### Power-ups & Items
-
-## Level 4
-
-### Difficulty
+#### Difficulty: Medium
+A more vertical level where you have to climb a tower climbing stairs, jumping over pits and avoiding traps. Already a much more difficult level than the first one, with jumps that can lead to insta-kill, traps with tight timing and tricky new enemies.
 
 ### Enemies
 
@@ -59,19 +41,10 @@ difficulty, items/power-ups/enemies/bosses. Collision layout.
 
 ### Power-ups & Items
 
-## Level 5
+## Level 3 - Outdoors
 
-### Difficulty
-
-### Enemies
-
-### Boss
-
-### Power-ups & Items
-
-## Level 6
-
-### Difficulty
+#### Difficulty: Medium - High
+A section with harder patterns of enemies compared of what came before. The new enemies are harder to deal than the ones before and the damage you take has been increased to 3 instead of 2. The stages are mixed with different types of enemies at the same time at strategic spots and can overwhelm easily overwhelm the player.
 
 ### Enemies
 
@@ -79,9 +52,32 @@ difficulty, items/power-ups/enemies/bosses. Collision layout.
 
 ### Power-ups & Items
 
-## Dracula's Keep
+## Level 4 - Underground
 
-### Difficulty
+#### Difficulty: High
+There is a considerable difficulty spike in this level. After falling down the abyss you find yourself in a cave where you will have to jump on moving platforms to cross pits of water, all while the enemies try to knock you off. The ceiling of the cave, in certain parts, is not tall enough and to cross you will have to crouch on the platform.
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+## Level 5 - Dracula's Castle Main Hall
+
+### Difficulty: Very High
+The enemy in this area are difficult to take care of unless you are properly prepared. The last stage is one of the hardest in the game, forcing you to avoid Medusa Heads at the same time you deal with two Axe Man.
+
+### Enemies
+
+### Boss
+
+### Power-ups & Items
+
+## Level 6 - Clock Tower
+
+#### Difficulty: Extreme
+The last level of the game. In the first stage you find 5 Phantom Bats, the boss of the first level, and is recommended you avoid them to proceed. After that you enter the inside of the Clock Tower, having harder platforming and many hard enemies, with Eagles carrying Hunchbacks trying to overwhelm the closer you get to the end. Once you exit the Clock Tower Interior there are no more obstacles and a clear path leads to Dracula's Throne, the final fight of the game. 
 
 ### Enemies
 
