@@ -242,12 +242,15 @@ Items can be found through out the adventure to help you in your quest. Like Sub
 
 #### Triple Shot - Lets you use your sub-weapon thrice before disappearing off-screen.
 
-Describe the mechanics of how the player plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be
-raised, and what actions are fired for each event? It may be helpful to break the
-objects into subcategories: player characters, non-player characters, room objects
-(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits), controller
-objects, etc.
+#### Money Bag - Gives you points. Different types of Money Bags gives you different amount of points.
+
+#### Pork Chop - Partially heals you. Found by breaking certain secret blocks.
+
+#### Magic Crystal - Appears after beating each boss. Heals you to full and makes you proceed to the next level.
+
+## Score
+
+In Castlevania there's a Score to let you track how well you're playing, shown in the HUD. This was very common in games of that time. This score is increased by beating enemies, collecting Money Bags and defeating the bosses. There is no High Score leaderboard in the game so it doesn't serve a real purpose, it's mostly a personal objective. There are many secret Money Bags that give you extra points and after beating the game you are restarted at the first level, with harder enemies, and exclusive secrets of the second playthrough, letting you farm even more points.
 
 # Controls 
 
