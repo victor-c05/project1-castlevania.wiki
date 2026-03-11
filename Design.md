@@ -81,6 +81,10 @@ A more vertical level where you have to climb a tower climbing stairs, jumping o
 
 ### Power-ups & Items
 
+There's a Triple Shot right of the second Black Knight, hidden in the block above to the right of him. 
+
+There's a Porkchop hidden at the beginning of the stage with the crushers, inside a block in the ground. If you drop to the part below you cannot get back up to get it.
+
 ## Level 3 - Outdoors
 
 #### Difficulty: Medium - High
@@ -104,6 +108,8 @@ A section with harder patterns of enemies compared of what came before. The new 
 | <h3> Mummy Man </h3> |Immune to the Watch. Both of them have effectively half of the Boss HP bar and will go down respectively. They start at both sides of the arena and will throw bandage balls periodically. There's a hidden Pork Chop Item inside the left part in the arena that can help if you are low hp and good sub-weapons for this fight are the Holy Water and the Cross. Generally it's recommended to place yourself so both of them are at the same side.|HP: 12 <br> Points: 3000 <br> Atk: 3|<img width="40" height="98" alt="image" src="https://github.com/user-attachments/assets/cc980b2f-ef79-40a2-87bd-56bd6e120fa7" />|
 
 ### Power-ups & Items
+
+There's a Pork-Chop hidden in the left part of the Boss Arena. 
 
 ## Level 4 - Underground
 
@@ -174,6 +180,8 @@ The last level of the game. In the first stage you find 5 Phantom Bats, the boss
 |Phase 2| <h3> Spirit of Dracula </h3>|The Spirit of Dracula (or the Cookie Monster, as fans call him affectionately) will start after defeating the first phase, transforming into a monstruous version of himself. He leaps around the room and shoots groups of three fireballs occassionally. He can be very hard to dodge as his jumps vary in height. An easy strategy for this fight is to bring Holy Water in this fight as, unlike his First Phase, his body is not immune to it. When the fight starts you can throw it to his feet, stunning him, jump and whip him in the head, then repeat until he's dead. |HP: 32 <br> Points: 50000 <br> Atk: 4|<img width="60" height="99" alt="image" src="https://github.com/user-attachments/assets/c9d2ac8c-5def-46fa-9993-2ad1ff782c79" />|
 
 ### Power-ups & Items
+
+There's a hidden Pork-Chop in the Stage of the Clock Tower upside, at the right side after going up the stairs and falling to the platform at the left. It's generally not worth getting it because you're constantly being assaulted by Eagles and Hunchbaks at this point and it's extremely hard to get it without getting hit at the same time, otften leading to falling off the edge.
 
 </details>
 
