@@ -42,6 +42,22 @@ Introductory level of the game. Leaves you room to experiment with the controls,
 
 ### Power-ups & Items
 
+#### Stage 0 
+
+The Stage before actually entering the Castle and finding any enemies, you can break the Torches, usually giving you at least one Morning Star and a Sub-weapon, alongside some Hearts, leaving you somewhat prepared for what's about to come.
+
+#### Stage 2
+
+You can find a Porkchop before going underground, in the wall on the right side, healing you partially.
+
+#### Stage 4
+
+You can find an axe inside a candle before fighting the Phantom Bat, making the battle a lot easier. If you get killed in this stage you will respawn next to this weapon, giving you a good second chance against him.
+
+#### Phantom Bat Arena
+
+On the right side of the arena there's a breakable block with a Double Shot inside. It disappears after a short time so be careful to not break it by accident without going to pick it up.
+
 ## Level 2 - Tower
 
 #### Difficulty: Medium
