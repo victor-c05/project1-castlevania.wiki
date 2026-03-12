@@ -252,25 +252,25 @@ Activating it will freeze all enemies on screen in place for the duration of the
 
 Items can be found through out the adventure to help you in your quest. Like Sub-Weapons they are found by hitting and breaking the candles of the walls. Some of these were already mentioned, like upgrades and hearts, but they are here in more depth.
 
-#### Small Heart - Gives 1 Heart. Most Candles drop 1.
+****Small Heart**** - Gives 1 Heart. Most Candles drop 1.
 
-#### Large Heart - Gives 5 Hearts. Found sometimes in Candles.
+****Large Heart**** - Gives 5 Hearts. Found sometimes in Candles.
 
-#### Cross / Rosary - Very rare Item. Instantly Kills any on-screen enemies.
+****Cross / Rosary**** - Very rare Item. Instantly Kills any on-screen enemies.
 
-#### Invisibility Potion - Very rare Item. Makes you invulnerable for a short while.
+****Invisibility Potion**** - Very rare Item. Makes you invulnerable for a short while.
 
-#### Morning Star - Upgrades your whip twice. 1st Time: Upgraded Damage   2nd Time: Upgraded Range
+****Morning Star**** - Upgrades your whip twice. 1st Time: Upgraded Damage   2nd Time: Upgraded Range
 
-#### Double Shot - Lets you use your sub-weapon twice before disappearing off-screen.
+****Double Shot**** - Lets you use your sub-weapon twice before disappearing off-screen.
 
-#### Triple Shot - Lets you use your sub-weapon thrice before disappearing off-screen.
+****Triple Shot**** - Lets you use your sub-weapon thrice before disappearing off-screen.
 
-#### Money Bag - Gives you points. Different types of Money Bags gives you different amount of points.
+****Money Bag**** - Gives you points. Different types of Money Bags gives you different amount of points.
 
-#### Pork Chop - Partially heals you. Found by breaking certain secret blocks.
+****Pork Chop**** - Partially heals you. Found by breaking certain secret blocks.
 
-#### Magic Crystal - Appears after beating each boss. Heals you to full and makes you proceed to the next level.
+****Magic Crystal**** - Appears after beating each boss. Heals you to full and makes you proceed to the next level.
 
 ## Score
 
